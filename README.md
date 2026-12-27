@@ -53,8 +53,8 @@ Grundlage sind Aufnahmen und Unterlagen, die Behörden veröffentlicht haben, er
 
 ## Weitere Kanäle
 
-- [CODE 911 Documentary](https://www.youtube.com/@CODE911Documentary): englische Ausgabe, im Aufbau
-- [Classified Constant](https://www.youtube.com/@CLASSIFIEDCONSTANT): englischsprachige Dokumentationen aus Gerichtsakten und freigegebenen Dokumenten
+- [CODE 911 Documentary](https://github.com/zeyrekemir/code-911-documentary): englische Ausgabe, im Aufbau
+- [Classified Constant](https://github.com/zeyrekemir/classified-constant): englischsprachige Dokumentationen aus Gerichtsakten und freigegebenen Dokumenten
 
 ## Technik
 
