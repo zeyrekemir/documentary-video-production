@@ -1,10 +1,10 @@
-# KOD 911: Dokumentationen aus öffentlichen Polizeiaufnahmen
+# Dokumentationen aus öffentlichen Polizeiaufnahmen: automatisierte Videoproduktion
 
 Python-Projekt, das aus freigegebenen Aufnahmen, Texten und Geodaten fertige Dokumentationen in 4K erzeugt: Grafiken, animierte Karten, Untertitel, Tonmischung und Schnitt.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für den türkischsprachigen YouTube-Kanal [KOD 911](https://www.youtube.com/@kod911sos). Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
+Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen türkischsprachigen YouTube-Kanal. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
 
-![Kanalbanner von KOD 911](bilder/banner.jpg)
+![Nachgestellte Verkehrskontrolle in 3D](bilder/3d-szene.jpg)
 
 ## Der Kanal in Zahlen
 
@@ -12,7 +12,7 @@ Eigenes Projekt von Mehmet Emir Zeyrek für den türkischsprachigen YouTube-Kana
 |---|---|
 | Aufrufe | 58.542 |
 | Wiedergabezeit | rund 3.400 Stunden |
-| Meistgesehenes Video | [über 20.000 Aufrufe](https://youtu.be/NV51VgjvMuw) |
+| Meistgesehenes Video | über 20.000 Aufrufe |
 | Veröffentlichte Videos | 20 |
 | Abonnenten | 236 |
 | Online seit | November 2026 |
@@ -39,22 +39,13 @@ flowchart LR
 - **3D-Szenen:** Nachgestellte Momente aus Blender, im Bild immer als Rekonstruktion gekennzeichnet.
 - **Prüfung:** Messung von Lautstärke, Stille und Laufzeit, Kontrolle der Schnitte und Untertitel.
 
-| Karte mit Route | 3D-Rekonstruktion |
-|---|---|
-| ![Karte mit Fluchtroute](bilder/karte.jpg) | ![Nachgestellte Verkehrskontrolle in 3D](bilder/3d-szene.jpg) |
-
-| Notruf-Ansicht | Hinweis vor dem Video |
-|---|---|
-| ![Grafik zu einem Notruf](bilder/notruf.jpg) | ![Hinweis für Zuschauer](bilder/hinweis.jpg) |
+| Karte | Notruf-Ansicht | Hinweis vor dem Video |
+|---|---|---|
+| ![Automatisch erzeugte Karte](bilder/karte.jpg) | ![Grafik zu einem Notruf](bilder/notruf.jpg) | ![Hinweis für Zuschauer](bilder/hinweis.jpg) |
 
 ## Umgang mit den Inhalten
 
 Grundlage sind Aufnahmen und Unterlagen, die Behörden veröffentlicht haben, ergänzt durch Presseberichte. Verletzungen und private Angaben werden unkenntlich gemacht. Vorwürfe gelten bis zu einem Urteil als Vorwürfe.
-
-## Weitere Kanäle
-
-- [CODE 911 Documentary](https://github.com/zeyrekemir/code-911-documentary): englische Ausgabe, im Aufbau
-- [Classified Constant](https://github.com/zeyrekemir/classified-constant): englischsprachige Dokumentationen aus Gerichtsakten und freigegebenen Dokumenten
 
 ## Technik
 
