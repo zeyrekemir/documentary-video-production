@@ -43,6 +43,10 @@ flowchart LR
 |---|---|---|
 | ![Automatisch erzeugte Karte](bilder/karte.jpg) | ![Grafik zu einem Notruf](bilder/notruf.jpg) | ![Hinweis für Zuschauer](bilder/hinweis.jpg) |
 
+| Routenverfolgung auf echten Luftbildern | Nachgestellte Verkehrskontrolle in Blender |
+|---|---|
+| ![Routenverfolgung auf echten Luftbildern](bilder/route.jpg) | ![Nachgestellte Verkehrskontrolle in Blender](bilder/3d-szene-wald.jpg) |
+
 ## Umgang mit den Inhalten
 
 Grundlage sind Aufnahmen und Unterlagen, die Behörden veröffentlicht haben, ergänzt durch Presseberichte. Verletzungen und private Angaben werden unkenntlich gemacht. Vorwürfe gelten bis zu einem Urteil als Vorwürfe.
