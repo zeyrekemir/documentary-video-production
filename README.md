@@ -4,7 +4,7 @@ Python project that turns released footage, text and geodata into finished docum
 
 Personal project by Mehmet Emir Zeyrek for his own Turkish YouTube channel. This repository presents the project; the source code is not public.
 
-![3D reconstruction of a traffic stop](bilder/3d-szene.jpg)
+![Night scene with police lights, rendered in Blender](images/3d-scene.jpg)
 
 ## The channel in numbers
 
@@ -39,13 +39,13 @@ flowchart LR
 - **3D scenes:** reconstructed moments made in Blender, always labelled as a reconstruction on screen.
 - **Checks:** loudness, silence and running time are measured, cuts and subtitles are reviewed.
 
-| Map | Emergency call view | Notice before the video |
-|---|---|---|
-| ![Automatically generated map](bilder/karte.jpg) | ![Graphic for an emergency call](bilder/notruf.jpg) | ![Viewer notice](bilder/hinweis.jpg) |
-
-| Route tracker on real aerial images | Traffic stop reconstructed in Blender |
+| Automatically generated map with route | Route tracker on real aerial images |
 |---|---|
-| ![Route tracker on real aerial images](bilder/route.jpg) | ![Traffic stop reconstructed in Blender](bilder/3d-szene-wald.jpg) |
+| ![Automatically generated map with route](images/map.jpg) | ![Route tracker on real aerial images](images/route.jpg) |
+
+| Traffic stop reconstructed in Blender | Emergency call graphic with sound wave |
+|---|---|
+| ![Traffic stop reconstructed in Blender](images/3d-scene-forest.jpg) | ![Emergency call graphic with sound wave](images/emergency-call.jpg) |
 
 ## How the content is handled
 
