@@ -1,60 +1,60 @@
-# Dokumentationen aus öffentlichen Polizeiaufnahmen: automatisierte Videoproduktion
+# Documentaries from public police footage: automated video production
 
-Python-Projekt, das aus freigegebenen Aufnahmen, Texten und Geodaten fertige Dokumentationen in 4K erzeugt: Grafiken, animierte Karten, Untertitel, Tonmischung und Schnitt.
+Python project that turns released footage, text and geodata into finished documentaries in 4K: graphics, animated maps, subtitles, audio mixing and editing.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen türkischsprachigen YouTube-Kanal. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
+Personal project by Mehmet Emir Zeyrek for his own Turkish YouTube channel. This repository presents the project; the source code is not public.
 
-![Nachgestellte Verkehrskontrolle in 3D](bilder/3d-szene.jpg)
+![3D reconstruction of a traffic stop](bilder/3d-szene.jpg)
 
-## Der Kanal in Zahlen
+## The channel in numbers
 
-| | Stand 27.12.2026 |
+| | As of 27 December 2026 |
 |---|---|
-| Aufrufe | 58.542 |
-| Wiedergabezeit | rund 3.400 Stunden |
-| Meistgesehenes Video | über 20.000 Aufrufe |
-| Veröffentlichte Videos | 20 |
-| Abonnenten | 236 |
-| Online seit | November 2026 |
+| Views | 58,542 |
+| Watch time | around 3,400 hours |
+| Most watched video | over 20,000 views |
+| Published videos | 20 |
+| Subscribers | 236 |
+| Online since | November 2026 |
 
-Quelle: YouTube-Statistik des Kanals.
+Source: YouTube statistics of the channel.
 
-## Ablauf
+## How it works
 
 ```mermaid
 flowchart LR
-  Q[Freigegebene Aufnahmen] --> W[Spracherkennung mit Zeitstempeln]
-  W --> U[Übersetzte Untertitel]
-  P[Schnittplan in Python] --> R[Rendern je Abschnitt]
+  Q[Released footage] --> W[Speech recognition with timestamps]
+  W --> U[Translated subtitles]
+  P[Edit plan in Python] --> R[Rendering per segment]
   U --> R
-  G[Luftbilder und Straßendaten] --> R
-  R --> M[Tonmischung]
-  M --> F[4K-Video]
-  F --> K[Prüfung]
+  G[Aerial images and road data] --> R
+  R --> M[Audio mix]
+  M --> F[4K video]
+  F --> K[Checks]
 ```
 
-- **Rendern:** Jeder Abschnitt hat eine Prüfsumme. Nach einer Änderung werden nur die betroffenen Abschnitte neu berechnet, mehrere davon gleichzeitig.
-- **Karten:** Kamerafahrt über Luftbilder, Route und Orte erscheinen passend zum gesprochenen Text.
-- **Ton:** Musik und Effekte werden mit NumPy selbst erzeugt; die Musik wird unter Gesprächen automatisch leiser.
-- **3D-Szenen:** Nachgestellte Momente aus Blender, im Bild immer als Rekonstruktion gekennzeichnet.
-- **Prüfung:** Messung von Lautstärke, Stille und Laufzeit, Kontrolle der Schnitte und Untertitel.
+- **Rendering:** every segment has a checksum. After a change only the affected segments are rendered again, several at the same time.
+- **Maps:** camera moves over aerial images; route and places appear in time with the narration.
+- **Sound:** music and effects are generated with NumPy; the music gets quieter automatically when someone speaks.
+- **3D scenes:** reconstructed moments made in Blender, always labelled as a reconstruction on screen.
+- **Checks:** loudness, silence and running time are measured, cuts and subtitles are reviewed.
 
-| Karte | Notruf-Ansicht | Hinweis vor dem Video |
+| Map | Emergency call view | Notice before the video |
 |---|---|---|
-| ![Automatisch erzeugte Karte](bilder/karte.jpg) | ![Grafik zu einem Notruf](bilder/notruf.jpg) | ![Hinweis für Zuschauer](bilder/hinweis.jpg) |
+| ![Automatically generated map](bilder/karte.jpg) | ![Graphic for an emergency call](bilder/notruf.jpg) | ![Viewer notice](bilder/hinweis.jpg) |
 
-| Routenverfolgung auf echten Luftbildern | Nachgestellte Verkehrskontrolle in Blender |
+| Route tracker on real aerial images | Traffic stop reconstructed in Blender |
 |---|---|
-| ![Routenverfolgung auf echten Luftbildern](bilder/route.jpg) | ![Nachgestellte Verkehrskontrolle in Blender](bilder/3d-szene-wald.jpg) |
+| ![Route tracker on real aerial images](bilder/route.jpg) | ![Traffic stop reconstructed in Blender](bilder/3d-szene-wald.jpg) |
 
-## Umgang mit den Inhalten
+## How the content is handled
 
-Grundlage sind Aufnahmen und Unterlagen, die Behörden veröffentlicht haben, ergänzt durch Presseberichte. Verletzungen und private Angaben werden unkenntlich gemacht. Vorwürfe gelten bis zu einem Urteil als Vorwürfe.
+The videos are based on footage and documents released by public authorities, supplemented by press reports. Injuries and private details are blurred. Allegations are treated as allegations until there is a verdict.
 
-## Technik
+## Technologies
 
-Python (Pillow, NumPy), FFmpeg, Blender, Whisper zur Spracherkennung, ElevenLabs für die Sprecherstimme, Luftbilder von USDA/USGS und Straßendaten von OpenStreetMap.
+Python (Pillow, NumPy), FFmpeg, Blender, Whisper for speech recognition, ElevenLabs for the narrator's voice, aerial images from USDA/USGS and road data from OpenStreetMap.
 
-## Entwicklung
+## Development
 
-Entwickelt mit Unterstützung von KI.
+Developed with AI assistance.
