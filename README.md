@@ -47,6 +47,14 @@ flowchart LR
 |---|---|
 | ![Traffic stop reconstructed in Blender](images/3d-scene-forest.jpg) | ![Emergency call graphic with sound wave](images/emergency-call.jpg) |
 
+| Snowy New York street at night, built in Blender | Building facade in falling snow, built in Blender |
+|---|---|
+| ![Snowy New York street at night, built in Blender](images/3d-street-winter.jpg) | ![Building facade in falling snow, built in Blender](images/3d-facade.jpg) |
+
+| Bank buildings at night, built in Blender | Safes with metal reflections, built in Blender |
+|---|---|
+| ![Bank buildings at night, built in Blender](images/3d-bank-buildings.jpg) | ![Safes with metal reflections, built in Blender](images/3d-safes.jpg) |
+
 ## How the content is handled
 
 The videos are based on footage and documents released by public authorities, supplemented by press reports. Injuries and private details are blurred. Allegations are treated as allegations until there is a verdict.
